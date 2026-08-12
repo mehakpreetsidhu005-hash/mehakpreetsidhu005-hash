@@ -1,16 +1,76 @@
-## Hi there 👋
+# Hi 👋, I'm Mehakpreet Kaur Sidhu
 
-<!--
-**mehakpreetsidhu005-hash/mehakpreetsidhu005-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & Data Science) Student  
+💻 Aspiring AI Engineer | Data Science Enthusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🌱 Currently learning Machine Learning, Data Science & EDA
+- 🐍 Working with Python, Pandas & NumPy
+- 🗄️ Learning and practicing SQL
+- 🤖 Exploring Machine Learning algorithms
+- 📊 Interested in Data Analysis and AI
+- 💡 Building projects to improve my practical skills
+
+---
+
+## 🛠️ Skills
+
+### Programming
+- Python
+- C++
+
+### Data Science
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- EDA
+
+### Machine Learning
+- Linear Regression
+- Logistic Regression
+- KNN
+- Decision Trees
+- Random Forest
+- Gradient Boosting
+- SVM
+
+### Database
+- SQL
+- MySQL
+- Database Fundamentals
+
+### Other
+- OOP
+- Git
+- GitHub
+- VS Code
+- Google Colab
+- Jupyter Notebook
+
+---
+
+## 📂 Projects
+
+🚧 Projects are being added as I continue learning and building.
+
+- 🏠 Loan Approval Prediction
+- 🚢 Titanic Survival Prediction
+- 🤖 Chatbot
+- 🌐 Multi-Language Translator
+
+---
+
+## 🎯 Current Goal
+
+To become a skilled **AI Engineer** by continuously learning,
+building real-world projects, and improving my problem-solving skills.
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: [Mehakpreet Kaur Sidhu](https://github.com/mehakpreetsidhu005-hash)
