@@ -55,10 +55,9 @@
 
 ## 📂 Projects
 
-🚧 Projects are being added as I continue learning and building.
 
 - 🏠 Loan Approval Prediction
-- 🤖 Chatbot
+- 🤖 Chatbot https://github.com/mehakpreetsidhu005-hash/-Gemini-Chatbot/tree/main
 
 
 ---
