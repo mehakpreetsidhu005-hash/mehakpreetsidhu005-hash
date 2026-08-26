@@ -58,9 +58,8 @@
 🚧 Projects are being added as I continue learning and building.
 
 - 🏠 Loan Approval Prediction
-- 🚢 Titanic Survival Prediction
 - 🤖 Chatbot
-- 🌐 Multi-Language Translator
+
 
 ---
 
