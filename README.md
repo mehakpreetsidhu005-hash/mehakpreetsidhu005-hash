@@ -56,7 +56,7 @@
 ## 📂 Projects
 
 
-- 🏠 Loan Approval Prediction
+- 🏠 Loan Approval Prediction https://github.com/mehakpreetsidhu005-hash/loan-approval-prediction
 - 🤖 Chatbot https://github.com/mehakpreetsidhu005-hash/-Gemini-Chatbot/tree/main
 
 
